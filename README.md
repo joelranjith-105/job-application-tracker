@@ -11,6 +11,20 @@ A full-stack Java web application built with **Spring Boot, Spring Security, Spr
 - **Search, Filter & CSV Export:** Filter applications by keyword (company, role, location), status, or type (*Internship / Full-Time*), and export all records to CSV in one click.
 - **Server-Side Validation:** Form input validation using Jakarta Bean Validation with clear inline error feedback.
 
+## Screenshots
+
+### Dashboard & Smart Reminders
+![Dashboard](screenshots/dashboard.png)
+
+### Add / Edit Application
+![Add Application](screenshots/add-application.png)
+
+### Interview Rounds Tracking
+![Interview Rounds](screenshots/interview-rounds.png)
+
+### User Login
+![Login](screenshots/login.png)
+
 ## Tech Stack
 
 | Layer | Technology |
@@ -44,5 +58,24 @@ Follows a standard layered MVC architecture:
 ### Setup & Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/job-application-tracker.git](https://github.com/YOUR_USERNAME/job-application-tracker.git)
+   git clone [https://github.com/joelranjith-105/job-application-tracker.git](https://github.com/joelranjith-105/job-application-tracker.git)
    cd job-application-tracker
+   ```
+2. Create the MySQL database:
+   ```sql
+   CREATE DATABASE job_tracker_db;
+   ```
+3. Configure your MySQL credentials in `src/main/resources/application.properties`:
+   ```properties
+   spring.datasource.username=root
+   spring.datasource.password=YOUR_MYSQL_PASSWORD
+   ```
+4. Run the application using the Maven wrapper:
+   ```bash
+   # macOS / Linux
+   ./mvnw spring-boot:run
+
+   # Windows PowerShell
+   .\mvnw.cmd spring-boot:run
+   ```
+5. Open `http://localhost:8080`, register an account, and start tracking applications.
